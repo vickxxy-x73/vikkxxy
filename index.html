@@ -1,0 +1,189 @@
+
+index.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>More Than Just Friendship ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a0b2e">
+<style>
+:root{--ink:#1a0b2e;--plum:#3b1553;--rose:#ff5f9e;--blush:#ffc2da;--lav:#d9c7ff;--glass:rgba(255,255,255,.09);--serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;--sans:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:var(--sans);color:#fff;background:radial-gradient(ellipse at 20% 10%,#5a1f7a 0,transparent 55%),radial-gradient(ellipse at 85% 90%,#8a2a63 0,transparent 55%),linear-gradient(160deg,var(--ink),var(--plum) 60%,#2a1040);overflow:hidden}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.fl{position:absolute;bottom:-40px;opacity:0;animation:rise linear forwards}
+@keyframes rise{10%{opacity:.8}100%{transform:translateY(-110vh) translateX(var(--dx)) rotate(var(--r));opacity:0}}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--lav),var(--rose));z-index:20;transition:width .6s;padding-top:env(safe-area-inset-top)}
+#mute{position:fixed;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:20;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:var(--glass);backdrop-filter:blur(10px);color:#fff;font-size:18px;cursor:pointer;display:none}
+.scr{position:fixed;inset:0;display:none;overflow-y:auto;padding:calc(64px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));z-index:1}
+.scr.on{display:flex;animation:fade .9s ease}
+@keyframes fade{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
+.box{margin:auto;width:100%;max-width:520px;text-align:center}
+.glass{background:var(--glass);border:1px solid rgba(255,255,255,.18);border-radius:28px;padding:34px 26px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 20px 60px rgba(10,0,30,.45),inset 0 1px 0 rgba(255,255,255,.2)}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.25;letter-spacing:.01em}
+h1{font-size:clamp(28px,7vw,40px);margin-bottom:12px;color:var(--blush)}
+h2{font-size:clamp(24px,6vw,34px);margin-bottom:18px;color:var(--blush)}
+.sub{color:var(--lav);line-height:1.7;margin-bottom:24px;font-size:16px}
+input{width:100%;padding:16px 20px;border-radius:50px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:17px;text-align:center;outline:none;margin-bottom:16px;font-family:inherit;transition:.3s}
+input::placeholder{color:rgba(217,199,255,.7)}
+input:focus{border-color:var(--rose);box-shadow:0 0 0 4px rgba(255,95,158,.2)}
+input.bad{animation:shake .4s;border-color:#ff7a9c}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.btn{border:0;cursor:pointer;padding:15px 30px;border-radius:50px;font-size:16px;font-weight:600;color:#fff;font-family:inherit;background:linear-gradient(135deg,#ff5f9e,#a64dff);box-shadow:0 8px 28px rgba(255,95,158,.4);animation:beat 2.2s infinite;margin:6px}
+.btn.ghost{background:var(--glass);border:1px solid rgba(255,255,255,.3);box-shadow:none;animation:none}
+.btn:active{transform:scale(.96)}
+@keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.06)}28%{transform:scale(1)}42%{transform:scale(1.05)}}
+.big{font-size:60px;display:inline-block;animation:beat 1.6s infinite;filter:drop-shadow(0 0 22px var(--rose));margin-bottom:10px}
+.q{font-family:var(--serif);font-size:clamp(19px,5vw,24px);line-height:1.75;margin-bottom:26px;animation:fade 1s}
+.dots{display:flex;gap:7px;justify-content:center;margin-bottom:22px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25);transition:.4s}
+.dots i.a{background:var(--rose);box-shadow:0 0 10px var(--rose);transform:scale(1.3)}
+.msg{line-height:1.85;font-size:16.5px;color:#f3e9ff;text-align:left}
+.msg p{margin-bottom:14px}
+.msg b{color:var(--blush);font-family:var(--serif);font-weight:400}
+.glow{text-shadow:0 0 18px rgba(255,95,158,.7),0 0 40px rgba(166,77,255,.5)}
+.sig{font-family:var(--serif);font-style:italic;color:var(--blush);margin:22px 0}
+#lic{display:none;margin-top:26px}
+#lic img{width:100%;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.hint{font-size:13px;color:var(--lav);margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<button id="mute" aria-label="Music on or off">🔊</button>
+<div id="fx"></div>
+<section class="scr on" id="s0"><div class="box glass">
+  <div class="big">❤️</div>
+  <h1>Heyyy, Someone Special! ❤️</h1>
+  <p class="sub">There is something special waiting just for you...<br><br>First, tell me your beautiful name...</p>
+  <input id="nm" type="text" maxlength="30" placeholder="only for rithika 🫀" autocomplete="off">
+  <button class="btn" id="go">Open Your Surprise 💌</button>
+</div></section>
+<section class="scr" id="s1"><div class="box glass">
+  <h1>Hey <span class="N"></span>... 🥹❤️</h1>
+  <p class="sub" style="font-size:18px">Unakkaga oru chinna surprise... But idhula irukkura feelings romba perusu. 🫂</p>
+  <button class="btn" id="read">Read My Heart 💖</button>
+</div></section>
+<section class="scr" id="s2"><div class="box glass">
+  <div class="dots" id="dots"></div>
+  <p class="q" id="qt"></p>
+  <button class="btn" id="nx">Next 💗</button>
+</div></section>
+<section class="scr" id="s3"><div class="box glass">
+  <div class="big">💗</div>
+  <h2 class="glow">One Thing You Should Always Remember... 💗</h2>
+  <div class="msg" id="em"></div>
+  <button class="btn" id="fin">Continue 🌹</button>
+</div></section>
+<section class="scr" id="s4"><div class="box glass">
+  <h2 class="glow" style="font-size:clamp(28px,7vw,40px)">Forever My Favourite Human ❤️</h2>
+  <div class="msg" id="fm"></div>
+  <p class="q glow" style="font-size:clamp(18px,4.6vw,22px);margin-top:20px">You're not just my friend... You're one of the most beautiful parts of my life. 🫂💗</p>
+  <p class="sig">With lots of love &amp; care,<br>Your Best Friend ❤️</p>
+  <button class="btn" id="mk">Get Our Special Licence 🎫</button>
+  <button class="btn ghost" id="rp">Replay 🔁</button>
+  <div id="lic">
+    <img id="li" alt="Special friendship licence">
+    <a class="btn" id="dl" download="rithika-special-licence.png" style="display:inline-block;text-decoration:none;margin-top:14px">Download Image ⬇️</a>
+    <p class="hint">On phone: if it doesn't download, long-press the image and save it 💗</p>
+  </div>
+</div></section>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let name="",qi=0,cur=0;const TOTAL=12;
+const quotes=[
+"Nee enakku just oru friend mattum illa... En life-la romba special-ah irukkura oru beautiful soul. ❤️🫂",
+"Friendship-nu oru vaarthai irukku... Aana un mela naan vachirukkura paasam and care, andha vaarthaiya vida romba perusu. 🥹💗",
+"Un smile paatha enakku happiness... Un sadness paatha enakkum kashtama irukkum. That's how much you mean to me. 🫶",
+"Daily pesanum-nu avasiyam illa... Aana nee nalla irukkanum-nu daily manasula ninaikkira oru person naan. ❤️",
+"Enakku un kooda irukkura memories mattum important illa... Un kooda innum neraya beautiful memories create pannanum. 🌍💞",
+"Sometimes, words can't explain feelings. Nee en life-la evlo special-nu en heart-ku mattum dhaan theriyum. 🥺",
+"Unakku ellarum irukkalam... Aana unakku oru problem vandha, un pecha calm-ah kekka naan eppovume ready-ah iruppen. 🫂",
+"Un happiness-ku reason aaga mudiyalana kooda paravala... Un sadness-ku reason-ah mattum naan eppovume irukka maaten. ❤️"];
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function prog(n){cur=n;$("#bar").style.width=(n/TOTAL*100)+"%"}
+function show(id,n){$$(".scr").forEach(s=>s.classList.remove("on"));const e=$("#"+id);e.classList.add("on");e.scrollTop=0;prog(n)}
+/* floating hearts, petals, sparkles */
+const sym=["💗","❤️","🌸","✨","🌹","💖","🪻","✨"];
+setInterval(()=>{if(document.hidden)return;const e=document.createElement("span");e.className="fl";e.textContent=sym[Math.random()*sym.length|0];
+e.style.cssText=`left:${Math.random()*100}%;font-size:${12+Math.random()*20}px;animation-duration:${7+Math.random()*7}s;--dx:${(Math.random()-.5)*120}px;--r:${(Math.random()-.5)*360}deg`;
+$("#fx").appendChild(e);setTimeout(()=>e.remove(),15000)},700);
+/* soft ambient music (WebAudio, starts only after a tap) */
+let ac,master,muted=false,mt;
+const chords=[[261.6,329.6,392],[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7]];
+function tone(f,t,d,v){const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=f;
+g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+d*.35);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+o.connect(g);g.connect(master);o.start(t);o.stop(t+d+.1)}
+function startMusic(){
+ $("#mute").style.display="block";
+ if(ac){ac.resume();return}
+ ac=new(window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.18;
+ const dl=ac.createDelay(1);dl.delayTime.value=.45;const fb=ac.createGain();fb.gain.value=.4;
+ master.connect(ac.destination);master.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(ac.destination);
+ let i=0;
+ const bar=()=>{const t=ac.currentTime+.05,c=chords[i%4];
+  c.forEach(f=>tone(f/2,t,7,.22));
+  [0,1,2,1,2,1,0,2].forEach((k,j)=>tone(c[k]*2,t+j*.75,2.6,.1));
+  i++};
+ bar();mt=setInterval(bar,6000);
+}
+$("#mute").onclick=()=>{if(!ac)return;muted=!muted;master.gain.value=muted?0:.18;$("#mute").textContent=muted?"🔇":"🔊"};
+/* flow */
+function begin(){
+ const v=$("#nm").value.trim();
+ if(!v){const i=$("#nm");i.classList.remove("bad");void i.offsetWidth;i.classList.add("bad");i.focus();return}
+ name=v;$$(".N").forEach(e=>e.textContent=name);startMusic();show("s1",1)}
+$("#go").onclick=begin;
+$("#nm").addEventListener("keydown",e=>{if(e.key==="Enter")begin()});
+function quote(){
+ const q=$("#qt");q.style.animation="none";void q.offsetWidth;q.style.animation="";q.textContent=quotes[qi];
+ $("#dots").innerHTML=quotes.map((_,i)=>`<i class="${i===qi?"a":""}"></i>`).join("");
+ $("#nx").textContent=qi===quotes.length-1?"Continue 💞":"Next 💗";prog(2+qi)}
+$("#read").onclick=()=>{qi=0;quote();show("s2",2)};
+$("#nx").onclick=()=>{if(qi<quotes.length-1){qi++;quote()}else{
+ const n=`<b>${esc(name)}</b>`;
+ $("#em").innerHTML=`<p>${n}, unakku theriyuma?</p><p>En life-la neraya relationships irukkalam. Aana ellarukkum ore maadhiri place irukkaadhu.</p><p>Unakku naan kuduthirukkura place romba special.</p><p>I don't want to be just another person in your contact list. I want to be someone you can trust, someone you can talk to without hesitation, and someone who genuinely wishes to see you happy.</p><p>Idhu just friendship-nu solli mudikka mudiyadha alavukku deep-ah irukkura paasam.</p><p>No expectations, no conditions, no pressure.</p><p>Just genuine care, unlimited support and a heart full of affection. ❤️🫂</p>`;
+ show("s3",10)}};
+$("#fin").onclick=()=>{
+ $("#fm").innerHTML=`<p>Nee en life-la vandhadhu oru coincidence-ah irukkalam...</p><p>Aana nee enakku ivlo special aanadhu, en life-oda beautiful feeling.</p><p>Un smile eppovume disappear aaga koodadhu.</p><p>Un dreams ellam nijamaaganum.</p><p>Life enga kondu ponaalum, nee eppovume happy-ah irukkanum.</p><p>Because you deserve all the happiness in this world. 🥹❤️</p>`;
+ $("#lic").style.display="none";show("s4",11);
+ for(let i=0;i<24;i++)setTimeout(()=>{const e=document.createElement("span");e.className="fl";e.textContent=["❤️","🌸","💗","🌷"][i%4];
+  e.style.cssText=`left:${Math.random()*100}%;font-size:${20+Math.random()*24}px;animation-duration:${5+Math.random()*5}s;--dx:${(Math.random()-.5)*80}px;--r:${(Math.random()-.5)*200}deg`;
+  $("#fx").appendChild(e);setTimeout(()=>e.remove(),11000)},i*120)};
+$("#rp").onclick=()=>{$("#nm").value="";name="";qi=0;show("s0",0)};
+/* licence image */
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function licence(){
+ const W=1200,H=800,c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");
+ const emo='"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji"';
+ let b=g.createLinearGradient(0,0,W,H);b.addColorStop(0,"#1a0b2e");b.addColorStop(.5,"#4a1a68");b.addColorStop(1,"#8a2a63");g.fillStyle=b;g.fillRect(0,0,W,H);
+ for(let i=0;i<70;i++){g.fillStyle=`rgba(255,200,230,${Math.random()*.5})`;g.beginPath();g.arc(Math.random()*W,Math.random()*H,Math.random()*2.5,0,7);g.fill()}
+ const gold=g.createLinearGradient(0,0,W,0);gold.addColorStop(0,"#ffd6e8");gold.addColorStop(.5,"#ffb3d1");gold.addColorStop(1,"#e8d4ff");
+ g.strokeStyle=gold;g.lineWidth=6;rr(g,30,30,W-60,H-60,30);g.stroke();g.lineWidth=2;rr(g,50,50,W-100,H-100,20);g.stroke();
+ g.textAlign="center";g.fillStyle="#ffc2da";g.shadowColor="#ff5f9e";g.shadowBlur=16;
+ g.font='bold 50px Georgia,serif';g.fillText("SPECIAL FRIENDSHIP LICENCE",W/2,140);
+ g.shadowBlur=0;g.fillStyle="#d9c7ff";g.font='italic 26px Georgia,serif';g.fillText("Valid forever · No expiry · Only for two people",W/2,188);
+ g.strokeStyle="rgba(255,194,218,.5)";g.lineWidth=1.5;g.beginPath();g.moveTo(200,216);g.lineTo(W-200,216);g.stroke();
+ g.fillStyle="#fff";g.font='28px Georgia,serif';g.fillText("Issued to",W/2,268);
+ g.fillStyle="#ffc2da";g.font='bold 40px Georgia,serif';g.fillText(name+"  &  Her Best Friend",W/2,320);
+ g.save();g.shadowColor="#ff5f9e";g.shadowBlur=30;g.fillStyle="#fff";
+ g.font=`bold 50px Georgia,${emo},serif`;g.fillText("i love you lot lot diii rithii 🫂🫀🫵🏻🥹",W/2,430);
+ g.font=`bold 44px Georgia,${emo},serif`;g.fillStyle="#ffc2da";g.fillText("Love -= pasam🫂❤️‍🩹 anbu",W/2,510);g.restore();
+ g.strokeStyle="rgba(255,194,218,.5)";g.beginPath();g.moveTo(200,568);g.lineTo(W-200,568);g.stroke();
+ g.fillStyle="#d9c7ff";g.font='italic 24px Georgia,serif';g.fillText("Rights: unlimited care · endless support · a listening heart · zero pressure",W/2,620);
+ g.font=`34px ${emo}`;g.fillText("❤️    🌸    💗    🌸    ❤️",W/2,700);
+ g.font='20px Georgia,serif';g.fillStyle="#ffc2da";g.fillText("With lots of love & care, Your Best Friend",W/2,742);
+ return c}
+$("#mk").onclick=()=>{
+ const url=licence().toDataURL("image/png");$("#li").src=url;$("#dl").href=url;
+ $("#dl").download=(name||"special").toLowerCase().replace(/\s+/g,"-")+"-special-licence.png";
+ $("#lic").style.display="block";$("#lic").scrollIntoView({behavior:"smooth"})};
+</script>
+</body>
+</html>
+Displaying index.html.
